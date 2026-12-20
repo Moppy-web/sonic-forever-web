@@ -76,7 +76,7 @@ var ENVIRONMENT_IS_SHELL = !ENVIRONMENT_IS_WEB && !ENVIRONMENT_IS_NODE && !ENVIR
 
 // --pre-jses are emitted after the Module integration code, so that they can
 // refer to Module (if they choose; they can also define Module)
-// include: C:\Users\k_and\AppData\Local\Temp\tmp3hy7qsfb.js
+// include: C:\Users\k_and\AppData\Local\Temp\tmpezf234s9.js
 
   if (!Module['expectedDataFileDownloads']) Module['expectedDataFileDownloads'] = 0;
   Module['expectedDataFileDownloads']++;
@@ -203,21 +203,21 @@ var ENVIRONMENT_IS_SHELL = !ENVIRONMENT_IS_WEB && !ENVIRONMENT_IS_NODE && !ENVIR
 
   })();
 
-// end include: C:\Users\k_and\AppData\Local\Temp\tmp3hy7qsfb.js
-// include: C:\Users\k_and\AppData\Local\Temp\tmpib0vbtmu.js
+// end include: C:\Users\k_and\AppData\Local\Temp\tmpezf234s9.js
+// include: C:\Users\k_and\AppData\Local\Temp\tmpljtxe4d1.js
 
     // All the pre-js content up to here must remain later on, we need to run
     // it.
     if ((typeof ENVIRONMENT_IS_WASM_WORKER !== 'undefined' && ENVIRONMENT_IS_WASM_WORKER) || (typeof ENVIRONMENT_IS_PTHREAD !== 'undefined' && ENVIRONMENT_IS_PTHREAD) || (typeof ENVIRONMENT_IS_AUDIO_WORKLET !== 'undefined' && ENVIRONMENT_IS_AUDIO_WORKLET)) Module['preRun'] = [];
     var necessaryPreJSTasks = Module['preRun'].slice();
-  // end include: C:\Users\k_and\AppData\Local\Temp\tmpib0vbtmu.js
-// include: C:\Users\k_and\AppData\Local\Temp\tmpbttow84k.js
+  // end include: C:\Users\k_and\AppData\Local\Temp\tmpljtxe4d1.js
+// include: C:\Users\k_and\AppData\Local\Temp\tmpo6nfqobb.js
 
     if (!Module['preRun']) throw 'Module.preRun should exist because file support used it; did a pre-js delete it?';
     necessaryPreJSTasks.forEach((task) => {
       if (!Module['preRun'].includes(task)) throw 'All preRun tasks that exist before user pre-js code should remain after; did you replace Module or modify Module.preRun?';
     });
-  // end include: C:\Users\k_and\AppData\Local\Temp\tmpbttow84k.js
+  // end include: C:\Users\k_and\AppData\Local\Temp\tmpo6nfqobb.js
 
 
 var programArgs = [];
@@ -9439,6 +9439,8 @@ var stringToUTF8Array = (str, heap, outIdx, maxBytesToWrite) => {
       ret = onDone(ret);
       return ret;
     };
+
+
   var requestFullscreen = Browser.requestFullscreen;
   var FS_createPath = (...args) => FS.createPath(...args);
 
@@ -9542,8 +9544,10 @@ if (Module['printErr']) err = Module['printErr'];
   Module['FS_unlink'] = FS_unlink;
   Module['FS_createPath'] = FS_createPath;
   Module['FS_createDevice'] = FS_createDevice;
+  Module['FS'] = FS;
   Module['FS_createDataFile'] = FS_createDataFile;
   Module['FS_createLazyFile'] = FS_createLazyFile;
+  Module['IDBFS'] = IDBFS;
   var missingLibrarySymbols = [
   'writeI53ToI64Clamped',
   'writeI53ToI64Signaling',
@@ -9842,7 +9846,6 @@ missingLibrarySymbols.forEach(missingLibrarySymbol)
   'FS_stdin_getChar_buffer',
   'FS_stdin_getChar',
   'FS_readFile',
-  'FS',
   'FS_lookupPath',
   'FS_getPath',
   'FS_hashName',
@@ -9998,7 +10001,6 @@ missingLibrarySymbols.forEach(missingLibrarySymbol)
   'Emval',
   'emval_methodCallers',
   'emval_invokerFunctions',
-  'IDBFS',
 ];
 unexportedSymbols.forEach(unexportedRuntimeSymbol);
 
